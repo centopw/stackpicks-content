@@ -1,3 +1,18 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "slug": "free-postgres-hosting-side-projects",
+      "title": "Free Postgres Hosting for Side Projects: 2024 Comparison",
+      "description": "Compare Neon, Supabase, Fly.io, and other free Postgres tiers with real limits, cold-start behavior, and migration paths.",
+      "published": "2026-11-29T07:47:05Z",
+      "updated": "2026-11-29T07:47:05Z",
+      "tags": [
+        "postgres",
+        "hosting",
+        "serverless",
+        "side-projects",
+        "database"
+      ]
+    }
+  ]
 }
